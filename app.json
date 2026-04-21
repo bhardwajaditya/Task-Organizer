@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Task Organizer",
+    "slug": "task-organizer-offline",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "taskorganizer",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.local.taskorganizer"
+    },
+    "android": {
+      "package": "com.local.taskorganizer",
+      "adaptiveIcon": {
+        "backgroundColor": "#f7f8f3"
+      }
+    },
+    "extra": {
+      "offlineStorage": "expo-sqlite/kv-store",
+      "eas": {
+        "projectId": "d5e52e1a-d751-4a1e-a52c-d7999967bcb5"
+      }
+    }
+  }
+}
